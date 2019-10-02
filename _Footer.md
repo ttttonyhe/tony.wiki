@@ -1,1 +1,1 @@
-Theme Tony | Under MIT License
+WordPress Theme **Tony** | Under GPL-3.0 License
